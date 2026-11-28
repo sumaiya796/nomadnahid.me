@@ -899,6 +899,9 @@ a.x-case__more { text-decoration: none; }
 .x-postlist .x-post .x-post__meta { font: 500 13px/1.4 var(--sans); color: var(--text-secondary); }
 .x-postlist .x-post .x-case__more { margin-top: 6px; }
 .x-postbody { max-width: 70ch; }
+.x-postfig { margin: 6px 0; }
+.x-postfig img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.x-postbody .x-postfaq summary { font-size: 17px; }
 .x-postbody.x-article { gap: 16px; line-height: 1.7; font: 17px/1.7 var(--sans); }
 .x-postbody.x-article > p, .x-postbody.x-article li { color: #3a3f4a; }
 .x-postbody.x-article .x-lede { font-size: 19px; line-height: 1.6; color: var(--x-ink); }
