@@ -915,6 +915,8 @@ a.x-case__more { text-decoration: none; }
 .x-related h2 { font: 800 22px/1.3 var(--x-display); letter-spacing: -0.02em; margin-bottom: 12px; }
 .x-related ul { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
 .x-related a { color: var(--x-ink); text-underline-offset: 3px; }
+figure.x-case__media { margin: 0; }
+.x-vh { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .x-404 { text-align: center; max-width: 60ch; margin-inline: auto; }
 .x-404 .x-more { justify-content: center; }
 
