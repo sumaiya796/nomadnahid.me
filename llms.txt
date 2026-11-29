@@ -38,6 +38,7 @@ Md Nahid Hossain (also known as Nahid Hossain) is a Google Ads Manager at Ecomcl
 
 ## Blog
 
+- Phone calls from Google Ads not tracked? Here is how to fix it: https://nomadnahid.me/blog/google-ads-phone-calls-not-tracked/
 - Google Ads' new invalid traffic card: what it shows and what to do: https://nomadnahid.me/blog/google-ads-invalid-traffic-card/
 - Why most Google Ads accounts optimise for the wrong thing: https://nomadnahid.me/blog/google-ads-optimising-wrong-conversion/
 - How to set up GA4 and Google Ads conversion tracking the right way (with GTM): https://nomadnahid.me/blog/ga4-google-ads-conversion-tracking-gtm/
