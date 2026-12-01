@@ -39,6 +39,7 @@ Md Nahid Hossain (also known as Nahid Hossain) is a Google Ads Manager at Ecomcl
 
 ## Blog
 
+- Google Ads clicks but no leads? Where to look first: https://nomadnahid.me/blog/google-ads-clicks-no-conversions/
 - Performance Max image extraction turns on by default on Dec 4: https://nomadnahid.me/blog/pmax-image-extraction-default/
 - Google spent double my daily budget: is that normal?: https://nomadnahid.me/blog/google-ads-daily-budget-overspend/
 - Google Ads Editor now turns AI Max on by default: what to check: https://nomadnahid.me/blog/google-ads-editor-ai-max-default/
