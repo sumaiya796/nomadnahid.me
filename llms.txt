@@ -39,6 +39,7 @@ Md Nahid Hossain (also known as Nahid Hossain) is a Google Ads Manager at Ecomcl
 
 ## Blog
 
+- Promotion Mode now supports Shopping campaigns: what to check before your sale: https://nomadnahid.me/blog/google-ads-promotion-mode-shopping/
 - Google Ads clicks but no leads? Where to look first: https://nomadnahid.me/blog/google-ads-clicks-no-conversions/
 - Performance Max image extraction turns on by default on Dec 4: https://nomadnahid.me/blog/pmax-image-extraction-default/
 - Google spent double my daily budget: is that normal?: https://nomadnahid.me/blog/google-ads-daily-budget-overspend/
