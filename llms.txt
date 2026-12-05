@@ -6,22 +6,22 @@ Md Nahid Hossain (also known as Nahid Hossain) is a Google Ads Manager at Ecomcl
 
 ## Services
 
-- Google Ads Management: Search, Performance Max, Shopping, Demand Gen, YouTube and Display, run against your cost per lead or sale. (https://nomadnahid.me/services/google-ads-management/)
-- Search Campaigns: Google Ads Search campaigns built on buying-intent keywords, tight ad groups and clean negatives. (https://nomadnahid.me/services/search-campaigns/)
-- Performance Max, Shopping & Merchant Center: E-commerce growth on Shopify and WooCommerce: product feed optimisation, Shopping and Performance Max built on sales value. (https://nomadnahid.me/services/performance-max-shopping/)
-- Lead Generation for Local Service Businesses: More calls, forms and booked jobs for dental, HVAC, plumbing, cleaning, repair and other local services. (https://nomadnahid.me/services/local-lead-generation/)
-- Google Ads Account Audit: A data-led review of structure, search intent, tracking, landing pages, CPA and ROAS, with a prioritised fix list. (https://nomadnahid.me/services/google-ads-audit/)
-- Online Conversion Tracking: Google Ads conversion tracking for forms, calls, bookings, purchases, chat and WhatsApp clicks, tested before you rely on it. (https://nomadnahid.me/services/conversion-tracking/)
-- Enhanced Conversions (Web & Leads): Enhanced Conversions for web and for leads, so Google Ads can recover more conversions lost to browser and cookie limits. (https://nomadnahid.me/services/enhanced-conversions/)
-- Offline Conversion Tracking: Import CRM, call and form-lead outcomes back into Google Ads, so campaigns optimise toward leads that become customers. (https://nomadnahid.me/services/offline-conversion-tracking/)
-- Server-Side Tracking (sGTM): Server-side Google Tag Manager for GA4 and Google Ads, for more control over the data your site sends. (https://nomadnahid.me/services/server-side-tracking/)
-- GA4 Setup & Reporting: A clean Google Analytics 4 property: key events, e-commerce events, Google Ads linking and reports you can read. (https://nomadnahid.me/services/ga4-setup-reporting/)
-- Google Tag Manager Setup: A tidy GTM container with clear tags, triggers and variables for Google Ads, GA4 and other platforms. (https://nomadnahid.me/services/google-tag-manager-setup/)
-- Booking System Tracking: Track appointments and bookings across Shopify, Halaxy, WordPress and Webflow booking tools in GA4 and Google Ads. (https://nomadnahid.me/services/booking-system-tracking/)
-- Conversion Rate Optimisation (CRO): Landing-page reviews and changes that help more of your paid clicks turn into calls, leads and sales. (https://nomadnahid.me/services/conversion-rate-optimization/)
-- YouTube Ads: Video campaigns for low-cost, engaged views first, then subscriber or customer growth. (https://nomadnahid.me/services/youtube-ads/)
-- Meta Ads (Facebook & Instagram): Facebook and Instagram campaigns for leads and sales, with the Meta Pixel and Conversions API set up properly. (https://nomadnahid.me/services/meta-ads/)
-- Looker Studio Dashboards & Reporting: Clear Looker Studio dashboards for leads, sales, cost per result and ROAS across Google Ads, GA4 and more. (https://nomadnahid.me/services/looker-studio-reporting/)
+- Google Ads Management (https://nomadnahid.me/services/google-ads-management/): Md Nahid Hossain is a Google Ads manager who builds and runs Search, Performance Max, Shopping, Demand Gen and YouTube campaigns for small and medium businesses, judging every campaign by what a lead or sale costs.
+- Search Campaigns (https://nomadnahid.me/services/search-campaigns/): Md Nahid Hossain is a Google Ads Search campaign specialist who builds keyword-led campaigns around buying intent, with tight ad groups, strong ads and negative keywords, judged on cost per lead or sale.
+- Performance Max, Shopping & Merchant Center (https://nomadnahid.me/services/performance-max-shopping/): Md Nahid Hossain is a Performance Max and Google Shopping specialist who sets up Merchant Center feeds, purchase tracking and PMax or Shopping campaigns for e-commerce stores, judged on ROAS.
+- Lead Generation for Local Service Businesses (https://nomadnahid.me/services/local-lead-generation/): Md Nahid Hossain is a Google Ads lead generation specialist for local service businesses such as dentists, HVAC, plumbing, cleaning and repair companies, getting calls and form leads at a cost per lead the business can live with.
+- Google Ads Account Audit (https://nomadnahid.me/services/google-ads-audit/): Md Nahid Hossain is a Google Ads auditor who reviews an account's structure, search terms, bidding, conversion tracking and landing pages and turns what he finds into a prioritised, plain-English action plan.
+- Online Conversion Tracking (https://nomadnahid.me/services/conversion-tracking/): Md Nahid Hossain is a conversion tracking expert who sets up and repairs Google Ads and GA4 tracking for forms, calls, bookings, purchases and WhatsApp clicks, so bidding learns from real results.
+- Enhanced Conversions (Web & Leads) (https://nomadnahid.me/services/enhanced-conversions/): Md Nahid Hossain is a Google Ads tracking specialist who sets up Enhanced Conversions for web and for leads through Google Tag Manager, so businesses measure more of the conversions they already get.
+- Offline Conversion Tracking (https://nomadnahid.me/services/offline-conversion-tracking/): Md Nahid Hossain is an offline conversion tracking expert who imports CRM, call and lead outcomes back into Google Ads, so bidding optimises for real customers instead of raw form fills.
+- Server-Side Tracking (sGTM) (https://nomadnahid.me/services/server-side-tracking/): Md Nahid Hossain is a server-side tracking specialist who sets up server-side Google Tag Manager (sGTM) for GA4 and Google Ads, for more accurate first-party conversion data.
+- GA4 Setup & Reporting (https://nomadnahid.me/services/ga4-setup-reporting/): Md Nahid Hossain is a GA4 specialist who sets up, audits and repairs Google Analytics 4: key events, e-commerce events, Google Ads linking and simple reports on leads, sales and traffic sources.
+- Google Tag Manager Setup (https://nomadnahid.me/services/google-tag-manager-setup/): Md Nahid Hossain is a Google Tag Manager specialist who installs, cleans up and documents GTM containers for GA4, Google Ads, Meta and call, form and WhatsApp tracking.
+- Booking System Tracking (https://nomadnahid.me/services/booking-system-tracking/): Md Nahid Hossain is a booking system tracking specialist who tracks completed appointments and bookings from tools such as Halaxy, hotel booking engines, Shopify, WordPress and Webflow in GA4 and Google Ads.
+- Conversion Rate Optimisation (CRO) (https://nomadnahid.me/services/conversion-rate-optimization/): Md Nahid Hossain is a conversion rate optimisation (CRO) specialist for Google Ads landing pages who improves message match, offers, forms and calls to action so more paid clicks become leads and sales.
+- YouTube Ads (https://nomadnahid.me/services/youtube-ads/): Md Nahid Hossain is a YouTube ads specialist who runs video campaigns in Google Ads for views, subscriber growth and conversions, with careful audience targeting and placement exclusions.
+- Meta Ads (Facebook & Instagram) (https://nomadnahid.me/services/meta-ads/): Md Nahid Hossain is a Meta Ads specialist who runs Facebook and Instagram lead and sales campaigns with the Meta Pixel and Conversions API set up, so results can be compared fairly with Google Ads.
+- Looker Studio Dashboards & Reporting (https://nomadnahid.me/services/looker-studio-reporting/): Md Nahid Hossain is a Looker Studio reporting specialist who builds dashboards for Google Ads and GA4 that show leads, sales, cost per result and ROAS in one report that updates automatically.
 
 ## Work
 
@@ -39,33 +39,33 @@ Md Nahid Hossain (also known as Nahid Hossain) is a Google Ads Manager at Ecomcl
 
 ## Blog
 
-- Merchant Center now says local promotions must be redeemable in-store: what shop owners should check: https://nomadnahid.me/blog/merchant-center-local-promotions-in-store/
-- Google Ads clicks from outside your service area? Check this location setting first: https://nomadnahid.me/blog/google-ads-clicks-outside-service-area/
-- Exact and phrase match can now show in AI Overviews and AI Mode: what owners should check: https://nomadnahid.me/blog/exact-phrase-match-ai-overviews-ai-mode/
-- Google Ads conversions counted twice? How to find duplicate leads in your data: https://nomadnahid.me/blog/google-ads-conversions-counted-twice/
-- Google Ads Demand Gen now has a $5 daily minimum: what small advertisers should do: https://nomadnahid.me/blog/google-ads-demand-gen-minimum-budget/
-- Google Ads tracking broken after a website change? How to spot it fast: https://nomadnahid.me/blog/google-ads-tracking-broken-after-website-change/
-- Google Ads campaign total budget: a fixed cap for your sale, and four catches: https://nomadnahid.me/blog/google-ads-campaign-total-budget/
-- Google Ads clicks but no leads? Check your landing page first: https://nomadnahid.me/blog/google-ads-landing-page-wasted-clicks/
-- Google Ads Book Appointment goal: three ways to count a booking, and the catch: https://nomadnahid.me/blog/google-ads-book-appointment-goal/
-- Google Ads featured actions: a Call bar on your landing page, on by default: https://nomadnahid.me/blog/google-ads-featured-actions/
-- Smart Bidding with few conversions: why results swing and what to do: https://nomadnahid.me/blog/google-ads-smart-bidding-few-conversions/
-- Google Ads negative keywords: stop paying for the wrong searches: https://nomadnahid.me/blog/google-ads-negative-keywords/
-- Promotion Mode now supports Shopping campaigns: what to check before your sale: https://nomadnahid.me/blog/google-ads-promotion-mode-shopping/
-- Google Ads clicks but no leads? Where to look first: https://nomadnahid.me/blog/google-ads-clicks-no-conversions/
-- Performance Max image extraction turns on by default on Dec 4: https://nomadnahid.me/blog/pmax-image-extraction-default/
-- Google spent double my daily budget: is that normal?: https://nomadnahid.me/blog/google-ads-daily-budget-overspend/
-- Google Ads Editor now turns AI Max on by default: what to check: https://nomadnahid.me/blog/google-ads-editor-ai-max-default/
-- Getting spam leads from Google Ads? Here is how to clean them up: https://nomadnahid.me/blog/google-ads-spam-leads/
-- Merchant Center says sales should not run past 30 days: what to check: https://nomadnahid.me/blog/merchant-center-sale-price-30-day-limit/
-- Phone calls from Google Ads not tracked? Here is how to fix it: https://nomadnahid.me/blog/google-ads-phone-calls-not-tracked/
-- Google Ads' new invalid traffic card: what it shows and what to do: https://nomadnahid.me/blog/google-ads-invalid-traffic-card/
-- Why most Google Ads accounts optimise for the wrong thing: https://nomadnahid.me/blog/google-ads-optimising-wrong-conversion/
-- How to set up GA4 and Google Ads conversion tracking the right way (with GTM): https://nomadnahid.me/blog/ga4-google-ads-conversion-tracking-gtm/
-- Performance Max for e-commerce: what to set up before you scale: https://nomadnahid.me/blog/performance-max-ecommerce-setup/
-- Google Ads for local service businesses: getting more calls and booked jobs: https://nomadnahid.me/blog/google-ads-local-service-leads/
-- How I set up e-commerce tracking: GTM, GA4 events, Google Ads purchase conversions and Enhanced Conversions: https://nomadnahid.me/blog/ecommerce-tracking-gtm-ga4-google-ads/
-- Lead-gen tracking across Google, Meta and GA4: forms, Conversions API and Enhanced Conversions: https://nomadnahid.me/blog/lead-gen-tracking-google-meta-ga4/
+- Merchant Center now says local promotions must be redeemable in-store: what shop owners should check: https://nomadnahid.me/blog/merchant-center-local-promotions-in-store/ (service: Performance Max, Shopping & Merchant Center)
+- Google Ads clicks from outside your service area? Check this location setting first: https://nomadnahid.me/blog/google-ads-clicks-outside-service-area/ (service: Lead Generation for Local Service Businesses)
+- Exact and phrase match can now show in AI Overviews and AI Mode: what owners should check: https://nomadnahid.me/blog/exact-phrase-match-ai-overviews-ai-mode/ (service: Search Campaigns)
+- Google Ads conversions counted twice? How to find duplicate leads in your data: https://nomadnahid.me/blog/google-ads-conversions-counted-twice/ (service: Online Conversion Tracking)
+- Google Ads Demand Gen now has a $5 daily minimum: what small advertisers should do: https://nomadnahid.me/blog/google-ads-demand-gen-minimum-budget/ (service: Google Ads Management)
+- Google Ads tracking broken after a website change? How to spot it fast: https://nomadnahid.me/blog/google-ads-tracking-broken-after-website-change/ (service: Online Conversion Tracking)
+- Google Ads campaign total budget: a fixed cap for your sale, and four catches: https://nomadnahid.me/blog/google-ads-campaign-total-budget/ (service: Google Ads Management)
+- Google Ads clicks but no leads? Check your landing page first: https://nomadnahid.me/blog/google-ads-landing-page-wasted-clicks/ (service: Conversion Rate Optimisation (CRO))
+- Google Ads Book Appointment goal: three ways to count a booking, and the catch: https://nomadnahid.me/blog/google-ads-book-appointment-goal/ (service: Booking System Tracking)
+- Google Ads featured actions: a Call bar on your landing page, on by default: https://nomadnahid.me/blog/google-ads-featured-actions/ (service: Conversion Rate Optimisation (CRO))
+- Smart Bidding with few conversions: why results swing and what to do: https://nomadnahid.me/blog/google-ads-smart-bidding-few-conversions/ (service: Google Ads Management)
+- Google Ads negative keywords: stop paying for the wrong searches: https://nomadnahid.me/blog/google-ads-negative-keywords/ (service: Search Campaigns)
+- Promotion Mode now supports Shopping campaigns: what to check before your sale: https://nomadnahid.me/blog/google-ads-promotion-mode-shopping/ (service: Performance Max, Shopping & Merchant Center)
+- Google Ads clicks but no leads? Where to look first: https://nomadnahid.me/blog/google-ads-clicks-no-conversions/ (service: Online Conversion Tracking)
+- Performance Max image extraction turns on by default on Dec 4: https://nomadnahid.me/blog/pmax-image-extraction-default/ (service: Performance Max, Shopping & Merchant Center)
+- Google spent double my daily budget: is that normal?: https://nomadnahid.me/blog/google-ads-daily-budget-overspend/ (service: Google Ads Management)
+- Google Ads Editor now turns AI Max on by default: what to check: https://nomadnahid.me/blog/google-ads-editor-ai-max-default/ (service: Search Campaigns)
+- Getting spam leads from Google Ads? Here is how to clean them up: https://nomadnahid.me/blog/google-ads-spam-leads/ (service: Lead Generation for Local Service Businesses)
+- Merchant Center says sales should not run past 30 days: what to check: https://nomadnahid.me/blog/merchant-center-sale-price-30-day-limit/ (service: Performance Max, Shopping & Merchant Center)
+- Phone calls from Google Ads not tracked? Here is how to fix it: https://nomadnahid.me/blog/google-ads-phone-calls-not-tracked/ (service: Online Conversion Tracking)
+- Google Ads' new invalid traffic card: what it shows and what to do: https://nomadnahid.me/blog/google-ads-invalid-traffic-card/ (service: Google Ads Account Audit)
+- Why most Google Ads accounts optimise for the wrong thing: https://nomadnahid.me/blog/google-ads-optimising-wrong-conversion/ (service: Online Conversion Tracking)
+- How to set up GA4 and Google Ads conversion tracking the right way (with GTM): https://nomadnahid.me/blog/ga4-google-ads-conversion-tracking-gtm/ (service: GA4 Setup & Reporting)
+- Performance Max for e-commerce: what to set up before you scale: https://nomadnahid.me/blog/performance-max-ecommerce-setup/ (service: Performance Max, Shopping & Merchant Center)
+- Google Ads for local service businesses: getting more calls and booked jobs: https://nomadnahid.me/blog/google-ads-local-service-leads/ (service: Lead Generation for Local Service Businesses)
+- How I set up e-commerce tracking: GTM, GA4 events, Google Ads purchase conversions and Enhanced Conversions: https://nomadnahid.me/blog/ecommerce-tracking-gtm-ga4-google-ads/ (service: Online Conversion Tracking)
+- Lead-gen tracking across Google, Meta and GA4: forms, Conversions API and Enhanced Conversions: https://nomadnahid.me/blog/lead-gen-tracking-google-meta-ga4/ (service: Online Conversion Tracking)
 
 ## Contact
 
@@ -73,6 +73,7 @@ Md Nahid Hossain (also known as Nahid Hossain) is a Google Ads Manager at Ecomcl
 - WhatsApp: +8801315551508 (https://wa.me/8801315551508)
 - Book a 30-minute call: https://calendar.app.google/p8CFzropzLoDKJ348 (Sun-Thu, 7-11 pm Dhaka time, GMT+6)
 - LinkedIn: https://www.linkedin.com/in/md-nahid-hossain1
+- LinkedIn newsletter "Ads That Pay": editions mirror the blog posts above (the website version is the original)
 - Fiverr: https://www.fiverr.com/ppc.pappu
 - Facebook: https://www.facebook.com/iamthenahid
 - Medium: https://medium.com/@nomadnahid
