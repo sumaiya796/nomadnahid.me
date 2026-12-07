@@ -39,6 +39,7 @@ Md Nahid Hossain (also known as Nahid Hossain) is a Google Ads Manager at Ecomcl
 
 ## Blog
 
+- Google tag gateway warnings in Tag Diagnostics: what they mean and what to fix: https://nomadnahid.me/blog/google-tag-gateway-diagnostics/ (service: Google Ads Management)
 - Google Ads cost per click too high? What to check before you cut your bids: https://nomadnahid.me/blog/google-ads-cost-per-click-too-high/ (service: Google Ads Management)
 - Google Ads AI labels: what the new disclosure means for your ads: https://nomadnahid.me/blog/google-ads-ai-label-setting/ (service: Google Ads Management)
 - Google Ads not showing? A 10-minute checklist before you raise your budget: https://nomadnahid.me/blog/google-ads-not-showing-low-impressions/ (service: Google Ads Management)
