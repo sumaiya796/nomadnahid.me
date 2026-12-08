@@ -39,6 +39,7 @@ Md Nahid Hossain (also known as Nahid Hossain) is a Google Ads Manager at Ecomcl
 
 ## Blog
 
+- Google Shopping carousel in Europe: comparison services may now win the whole row: https://nomadnahid.me/blog/google-shopping-carousel-europe-css/ (service: Performance Max, Shopping & Merchant Center)
 - Google Ads leads that never become customers: how enhanced conversions for leads help: https://nomadnahid.me/blog/google-ads-enhanced-conversions-for-leads/ (service: Enhanced Conversions (Web & Leads))
 - Google tag gateway warnings in Tag Diagnostics: what they mean and what to fix: https://nomadnahid.me/blog/google-tag-gateway-diagnostics/ (service: Google Ads Management)
 - Google Ads cost per click too high? What to check before you cut your bids: https://nomadnahid.me/blog/google-ads-cost-per-click-too-high/ (service: Google Ads Management)
