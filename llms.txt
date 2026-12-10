@@ -39,6 +39,7 @@ Md Nahid Hossain (also known as Nahid Hossain) is a Google Ads Manager at Ecomcl
 
 ## Blog
 
+- Why GA4 and Google Ads show different conversion numbers (and which to trust): https://nomadnahid.me/blog/ga4-vs-google-ads-conversions-different/ (service: GA4 Setup & Reporting)
 - Google Ads AI Brief: how to tell Google's AI what to say and where to show: https://nomadnahid.me/blog/google-ads-ai-brief-guidelines/ (service: Google Ads Management)
 - Is Performance Max taking credit for your own brand searches?: https://nomadnahid.me/blog/pmax-brand-exclusions-own-brand-searches/ (service: Performance Max, Shopping & Merchant Center)
 - Google Ads Ask Advisor will fix broken conversion tracking: what owners should do now: https://nomadnahid.me/blog/ask-advisor-broken-conversion-tracking/ (service: Online Conversion Tracking)
