@@ -39,6 +39,7 @@ Md Nahid Hossain (also known as Nahid Hossain) is a Google Ads Manager at Ecomcl
 
 ## Blog
 
+- Google Ads Lead Forms Can Now Block Spam With SMS Codes: https://nomadnahid.me/blog/google-ads-lead-form-phone-verification/ (service: Lead Generation for Local Service Businesses)
 - Google Fixed a Call Tracking Bug: Check Your Missing Calls Since July: https://nomadnahid.me/blog/google-forwarding-number-bug-call-reporting/ (service: Online Conversion Tracking)
 - Merchant Center Image Rule: Check Your Product Photos Before January 31: https://nomadnahid.me/blog/merchant-center-image-size-500x500/ (service: Performance Max, Shopping & Merchant Center)
 - Google Ads Final URL Suffix vs Tracking Template: What AI Max Advertisers Should Check: https://nomadnahid.me/blog/google-ads-final-url-suffix-ai-max/ (service: Online Conversion Tracking)
