@@ -39,6 +39,7 @@ Md Nahid Hossain (also known as Nahid Hossain) is a Google Ads Manager at Ecomcl
 
 ## Blog
 
+- Google Ads Now Flags Bad IP Addresses in Offline Conversion Uploads: https://nomadnahid.me/blog/google-ads-fix-ip-address-format-alert/ (service: Offline Conversion Tracking)
 - Google Call-Only Ads Stop in February 2027: Move to Call Assets: https://nomadnahid.me/blog/google-ads-call-only-ads-call-assets/ (service: Google Ads Management)
 - Google Now Points New Campaigns to Performance Max, Not Smart: https://nomadnahid.me/blog/smart-campaigns-replaced-performance-max/ (service: Performance Max, Shopping & Merchant Center)
 - Google Can Now Show Dynamic Callouts as Your Ad Headlines: https://nomadnahid.me/blog/google-ads-dynamic-callouts-headlines/ (service: Google Ads Management)
