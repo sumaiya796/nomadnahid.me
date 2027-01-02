@@ -39,6 +39,7 @@ Md Nahid Hossain (also known as Nahid Hossain) is a Google Ads Manager at Ecomcl
 
 ## Blog
 
+- GA4 IP Addresses Will Flow to Google Ads From February 1, 2027: https://nomadnahid.me/blog/ga4-ip-addresses-google-ads-february-2027/ (service: GA4 Setup & Reporting)
 - Google Ads Will Pause Whole Accounts Missing Certification: https://nomadnahid.me/blog/google-ads-account-pause-missing-certification/ (service: Google Ads Management)
 - Google Tag Is Becoming a Tag Manager Container in January 2027: https://nomadnahid.me/blog/google-tag-tag-manager-unification/ (service: Google Tag Manager Setup)
 - Google Ads Cart Abandonment Ads Need Purchase Events With Product IDs: https://nomadnahid.me/blog/google-ads-cart-abandonment-purchase-events/ (service: Google Ads Management)
